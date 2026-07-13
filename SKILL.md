@@ -1,7 +1,7 @@
 ﻿---
 name: webdev
 description: Master web development skill — full-stack planning, frontend, backend, security, deploy, test, optimize, and ship. Loads sub-skills on demand from the opencode ecosystem. Includes orchestrated team critique, dynamic skill discovery, and a continuous quality loop.
-package: roguecodes/webdev
+package: jeremygideonbareh/webdev-skill
 version: 2.0.0
 install: npx skills add roguecodes/webdev
 dependencies:
