@@ -1,0 +1,106 @@
+{
+  "name": "webdev",
+  "version": "2.0.0",
+  "description": "Master web development orchestration skill — full-stack planning, frontend, backend, security, deploy, test, optimize, and ship. Orchestrated team critique, dynamic skill discovery, and continuous quality loop.",
+  "author": "Rogue Code",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/roguecodes/webdev-skill"
+  },
+  "keywords": [
+    "opencode",
+    "skill",
+    "web-development",
+    "full-stack",
+    "orchestration",
+    "agent"
+  ],
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "skills": {
+    "schema": "https://skills.sh/schema.json",
+    "package": "roguecodes/webdev",
+    "dependencies": [
+      "writing-plans",
+      "brainstorming",
+      "plan-ceo-review",
+      "plan-eng-review",
+      "plan-design-review",
+      "cso",
+      "qa",
+      "dispatching-parallel-agents",
+      "subagent-driven-development",
+      "executing-plans",
+      "impeccable",
+      "frontend-design",
+      "vercel-react-best-practices",
+      "vercel-composition-patterns",
+      "vercel-web-design-guidelines",
+      "web-perf",
+      "writing-guidelines",
+      "supabase-postgres-best-practices",
+      "netlify-forms",
+      "auth-patterns",
+      "audit-context-building",
+      "openai-security",
+      "vercel-firewall",
+      "cloudflare",
+      "deploy-to-vercel",
+      "deployments-cicd",
+      "env-vars",
+      "test-driven-development",
+      "agent-browser",
+      "coderabbit-code-review",
+      "vercel-optimize",
+      "requesting-code-review",
+      "finishing-a-development-branch",
+      "ship",
+      "using-git-worktrees",
+      "project-memory",
+      "task-observer",
+      "find-skills",
+      "systematic-debugging",
+      "diagnosing-bugs",
+      "refactor-cleaner",
+      "verification-before-completion"
+    ],
+    "plugins": [
+      "opencode-supermemory",
+      "opencode-websearch-cited",
+      "opencode-vibeguard",
+      "oh-my-opencode"
+    ],
+    "mcps": {
+      "required": [
+        "playwright-mcp",
+        "github-mcp",
+        "context7"
+      ],
+      "optional": [
+        "supabase-mcp",
+        "sentry-mcp",
+        "stripe-mcp",
+        "firecrawl-mcp"
+      ]
+    },
+    "env": {
+      "required": [
+        "GEMINI_API_KEY",
+        "Z_AI_API_KEY",
+        "21ST_API_KEY",
+        "GITHUB_TOKEN"
+      ],
+      "optional": [
+        "FIRECRAWL_API_KEY",
+        "SUPABASE_URL",
+        "SUPABASE_SERVICE_KEY",
+        "SENTRY_AUTH_TOKEN",
+        "STRIPE_API_KEY",
+        "ANTHROPIC_API_KEY",
+        "OPENAI_API_KEY"
+      ]
+    }
+  }
+}
